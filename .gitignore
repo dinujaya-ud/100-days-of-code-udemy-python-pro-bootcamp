@@ -1,0 +1,5 @@
+.idea/
+pycache/
+*.pyc
+course-remote-info.yaml
+course-info.yaml
