@@ -6,4 +6,6 @@ states_of_america[1] = "Pencilvania"
 
 states_of_america.append("Angelaland")  #Add a single item to the end of the list
 
+states_of_america.extend(["Alabama", "Alaska"])
+
 print(states_of_america)
