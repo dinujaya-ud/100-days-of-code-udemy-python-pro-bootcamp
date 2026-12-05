@@ -1,4 +1,3 @@
-import random
 fruits = ["Apple", "Peach", "Pear"]
 
 for fruit in fruits:
