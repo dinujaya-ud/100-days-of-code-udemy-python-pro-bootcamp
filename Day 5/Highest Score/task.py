@@ -10,3 +10,14 @@ for score in student_scores:
     sum1 += score
 
 print(sum1)
+
+#find max
+print(max(student_scores))
+
+max1 = 0
+for score in student_scores:
+    if score > max1:
+        max1 = score
+
+print(max1)
+
