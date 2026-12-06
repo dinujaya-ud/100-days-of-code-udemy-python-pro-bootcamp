@@ -20,10 +20,11 @@ for char in range(0, nr_symbols): # range(1, nr_symbols + 1):
 for char in range(0, nr_numbers): # range(1, nr_numbers + 1):
     password_list.append(random.choice(numbers))
 
-print(password_list)
+print(password_list)  # pure one
+
 random.shuffle(password_list)
 
-print(password_list)
+print(password_list)  # after shuffle
 
 # password = "".join(password_list)
 
